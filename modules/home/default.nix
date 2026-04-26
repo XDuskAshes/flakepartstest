@@ -3,6 +3,6 @@
 {
     flake.homeModules = {
         firefox = import ./firefox.nix;
-        neovim = import ./neovim.nix
+        neovim = import ./neovim.nix;
     };
 }

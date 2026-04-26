@@ -28,7 +28,7 @@
                 ];
                 auto-optimise-store = true;
             };
-        }
+        };
 
         nixpkgs = {
             config.allowUnfree = true;
@@ -58,7 +58,7 @@
             alsa = {
                 enable = true;
                 support32Bit = true;
-            }
+            };
             pulse.enable = true;
         };
 
@@ -100,7 +100,7 @@
             craftos-pc
         ];
 
-        programs.gnupkg.agent = {
+        programs.gnupg.agent = {
             enable = true;
             enableSSHSupport = true;
             pinentryPackage = pkgs.pinentry-qt
