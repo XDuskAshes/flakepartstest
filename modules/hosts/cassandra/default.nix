@@ -19,7 +19,7 @@
                         inputs.self.homeModules.neovim
                     ];
                 };
-            };
+            }
         ];
-    }
+    };
 }
