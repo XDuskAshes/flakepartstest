@@ -6,6 +6,7 @@
             self.nixosModules.cassandraHardware
             self.nixosModules.cassandraHardwareAcceleration
             self.nixosModules.cassandraBootloader
+            self.nixosModules.kdePlasma
         ];
         
         boot.kernelPackages = pkgs.linuxPackages_zen;
@@ -70,6 +71,10 @@
             isNormalUser = true;
             description = "Dusk";
             extraGroups = [ "networkmanager" "wheel" ];
+            packages = with pkgs; [
+                self.homeModules.firefox
+                self.homeModules.neovim
+            ];
             shell = pkgs.fish;
         };
 
@@ -93,7 +98,6 @@
             vscodium
             easyeffects
             craftos-pc
-            kdePackages.dolphin
         ];
 
         programs.gnupkg.agent = {
