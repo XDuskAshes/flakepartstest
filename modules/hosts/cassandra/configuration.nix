@@ -97,6 +97,7 @@
             vscodium
             easyeffects
             craftos-pc
+            zoxide
         ];
 
         programs.gnupg.agent = {
