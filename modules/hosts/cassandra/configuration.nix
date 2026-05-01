@@ -2,11 +2,12 @@
 
 {
     flake.nixosModules.cassandraConfiguration = { pkgs, ... }: {
-        imports = [
-            self.nixosModules.cassandraHardware
-            self.nixosModules.cassandraHardwareAcceleration
-            self.nixosModules.cassandraBootloader
-            self.nixosModules.kdePlasma
+        imports = with self.nixosModules; [
+            cassandraHardware
+            cassandraHardwareAcceleration
+            cassandraBootloader
+            kdePlasma
+            greeter
         ];
 
         boot.kernelPackages = pkgs.linuxPackages_zen;
