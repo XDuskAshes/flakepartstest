@@ -98,6 +98,7 @@
             easyeffects
             craftos-pc
             zoxide
+            foot
         ];
 
         programs.gnupg.agent = {
