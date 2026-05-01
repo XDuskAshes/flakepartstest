@@ -12,6 +12,7 @@
         greeter
         fonts
         termutils
+        discord
       ];
 
       boot.kernelPackages = pkgs.linuxPackages_zen;
