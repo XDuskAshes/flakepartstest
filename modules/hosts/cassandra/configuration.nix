@@ -65,6 +65,7 @@
         # Clusterfuck central!
         services.flatpak.enable = true;
         xdg.portal.enable = true;
+        xdg.autostart.enable = true;
         programs.git.enable = true;
         programs.fish.enable = true;
         users.users.dusk = {
