@@ -1,14 +1,14 @@
-{ self, inputs, ... }:
+{ self, ... }:
 
 {
-    flake.nixosModules.cassandraConfiguration = { pkgs, lib, ... }: {
+    flake.nixosModules.cassandraConfiguration = { pkgs, ... }: {
         imports = [
             self.nixosModules.cassandraHardware
             self.nixosModules.cassandraHardwareAcceleration
             self.nixosModules.cassandraBootloader
             self.nixosModules.kdePlasma
         ];
-        
+
         boot.kernelPackages = pkgs.linuxPackages_zen;
 
         networking = {
@@ -71,7 +71,7 @@
             isNormalUser = true;
             description = "Dusk";
             extraGroups = [ "networkmanager" "wheel" ];
-            packages = with pkgs; [
+            packages = [
                 self.homeModules.firefox
                 self.homeModules.neovim
             ];

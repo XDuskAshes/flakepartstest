@@ -1,6 +1,6 @@
-{ self, inputs, ... }: {
-    flake.nixosModules.kdePlasma = { config, pkgs, ... }: {
-        
+{ self, ... }: {
+    flake.nixosModules.kdePlasma = { pkgs, ... }: {
+
         imports = [
             self.nixosModules.basewl
         ];
@@ -20,5 +20,5 @@
             elisa
             discover
         ];
-    }
+    };
 }
