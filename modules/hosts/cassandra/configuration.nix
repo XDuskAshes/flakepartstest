@@ -8,6 +8,8 @@
             cassandraBootloader
             kdePlasma
             greeter
+            fonts
+            termutils
         ];
 
         boot.kernelPackages = pkgs.linuxPackages_zen;
