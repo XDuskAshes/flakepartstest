@@ -1,8 +1,11 @@
-{ ... }: {
-    flake.nixosModules.basewl = { pkgs, ... }: {
-        programs.xwayland.enable = true;
-        environment.systemPackages = with pkgs; [
-            xwayland-satellite
-        ];
+{ ... }:
+{
+  flake.nixosModules.basewl =
+    { pkgs, ... }:
+    {
+      programs.xwayland.enable = true;
+      environment.systemPackages = with pkgs; [
+        xwayland-satellite
+      ];
     };
 }

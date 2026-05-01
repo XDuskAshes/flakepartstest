@@ -1,13 +1,16 @@
-{ self, inputs, ... }: {
-    flake.nixosModules.greeter = { config, lib, pkgs, ... }: {
-        services.greetd = {
-            enable = true;
-            settings = {
-                default_session = {
-                    command = "${pkgs.tuigreet}/bin/tuigreet --time";
-                    user = "greeter";
-                };
-            };
+{ ... }:
+{
+  flake.nixosModules.greeter =
+    { pkgs, ... }:
+    {
+      services.greetd = {
+        enable = true;
+        settings = {
+          default_session = {
+            command = "${pkgs.tuigreet}/bin/tuigreet --time";
+            user = "greeter";
+          };
         };
+      };
     };
 }
