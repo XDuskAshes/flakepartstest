@@ -1,5 +1,5 @@
-{ self, inputs, ... }: {
-    flake.nixosModules.cassandraHardwareAcceleration = { config, pkgs, ... }: {
+{ ... }: {
+    flake.nixosModules.cassandraHardwareAcceleration = { ... }: {
         services.xserver.videoDrivers = [ "nvidia" ];
 
         hardware = {

@@ -1,7 +1,7 @@
 
 
-{ self, inputs, ... }: {
-    flake.nixosModules.cassandraHardware = { config, lib, pkgs, modulesPath, ... }: {
+{ ... }: {
+    flake.nixosModules.cassandraHardware = { config, lib, modulesPath, ... }: {
         imports =
             [ (modulesPath + "/installer/scan/not-detected.nix")
             ];

@@ -1,5 +1,5 @@
-{ self, inputs, ... }: {
-    flake.nixosModules.cassandraBootloader = { config, pkgs, ... }: {
+{ ... }: {
+    flake.nixosModules.cassandraBootloader = { ... }: {
         boot.loader = {
             limine = {
                 enable = true;
