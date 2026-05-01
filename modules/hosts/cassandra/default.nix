@@ -14,10 +14,13 @@
                 home-manager.useUserPackages = true;
 
                 home-manager.users.dusk = {
-                    imports = [
-                        inputs.self.homeModules.firefox
-                        inputs.self.homeModules.neovim
+                    imports = with inputs.self.homeModules; [
+                        firefox
+                        neovim
+                        zed
+                        keepassxc
                     ];
+                    home.stateVersion = "26.05";
                 };
             }
         ];
