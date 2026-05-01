@@ -4,5 +4,5 @@
 { self, inputs, ... }: {
     flake.nixosModules.moduleName = { params, ... }: {
 
-    }
+    };
 }
