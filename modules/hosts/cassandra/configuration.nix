@@ -71,9 +71,10 @@
             isNormalUser = true;
             description = "Dusk";
             extraGroups = [ "networkmanager" "wheel" ];
-            packages = [
-                self.homeModules.firefox
-                self.homeModules.neovim
+            packages = with self.homeModules; [
+                firefox
+                neovim
+                zed
             ];
             shell = pkgs.fish;
         };
