@@ -2,8 +2,8 @@
 
 {
     flake.homeModules = {
-        firefox = import ./firefox.nix;
-        neovim = import ./neovim.nix;
-        zed = import ./zed.nix;
+        firefox = import ./_firefox.nix;
+        neovim = import ./_neovim.nix;
+        zed = import ./_zed.nix;
     };
 }
